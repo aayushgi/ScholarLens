@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+asyncio
+psycopg2-binary
+redis
+FlagEmbedding
+torch
+transformers
+PyMuPDF  # for fitz
+pydantic
+
+pgvector==0.5.1
