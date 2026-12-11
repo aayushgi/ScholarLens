@@ -1,5 +1,5 @@
 ﻿
-const API_BASE_URL = 'http://localhost:8000';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
 // Extract a useful error message from a failed API response.
 async function getErrorMessage(response, fallbackMessage) {
